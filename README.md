@@ -1,50 +1,18 @@
-# 👋 Hi, I'm Pooria!
+# 💫 About Me:
+# About Me<br><br>Hi, I'm **Pooria Bahrami** — an AI Developer, Full-Stack Engineer, and Independent Software Builder.<br><br>I specialize in building intelligent applications, modern web experiences, and practical software solutions. My work combines AI-powered development, full-stack engineering, automation, and creative problem-solving to turn ideas into functional products.<br><br>### What I Do<br>- **AI Development:** AI-powered applications, intelligent agents, LLM integrations, and automation workflows.<br>- **Full-Stack Development:** Building scalable web applications, APIs, backend systems, and modern user interfaces.<br>- **Creative Web Development:** Interactive 3D websites and immersive digital experiences using Three.js and WebGL.<br>- **Desktop & Mobile Applications:** Developing software for Windows, Android, and cross-platform environments.<br>- **Open Source:** Exploring new technologies, building developer tools, and contributing to open-source projects.<br><br>### My Approach<br>I believe technology should solve real problems. I use AI-assisted development, modern engineering tools, and continuous experimentation to build products efficiently without compromising functionality or quality.<br><br>### Currently<br>- Building AI-powered software and developer tools.<br>- Exploring autonomous AI agents and intelligent automation.<br>- Developing modern web and desktop applications.<br>- Expanding my open-source work and collaborating with developers worldwide.<br><br>### Let's Connect<br>I'm open to interesting projects, open-source collaborations, and opportunities to build something meaningful.<br><br>🌐 Website: https://pooria.sitepardazan.com  <br>💻 GitHub: https://github.com/xpoorib
 
-🚀 **AI enthusiast | Prompt engineer | Builder of practical digital experiences**
 
-I explore artificial intelligence, build useful projects, and share carefully designed prompts. This GitHub profile showcases my interests, experiments, and ongoing learning journey.
+## 🌐 Socials:
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/pb_god_ai) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:xpoorib@atomicmail.io) 
 
-## 🧠 What I Focus On
+# 💻 Tech Stack:
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Astro](https://img.shields.io/badge/astro-%232C2052.svg?style=for-the-badge&logo=astro&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Swift](https://img.shields.io/badge/swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white) ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Electron.js](https://img.shields.io/badge/Electron-191970?style=for-the-badge&logo=Electron&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=xpoorib&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=xpoorib&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=xpoorib&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-- 🤖 Artificial intelligence and prompt engineering
-- 🧩 Creating practical tools and experiments
-- 🌐 Web development and digital services
-- ✍️ Prompt design and AI workflows
-- 📚 Learning, building, and sharing knowledge
+---
+[![](https://komarev.com/ghpvc/?username=xpoorib&icon=0&color=0)](https://visitcount.itsvg.in)
 
-## 🌟 Featured Projects
-
-### 🔗 [PromptDock Profile](https://www.promptdock.ai/u/pooriaba7130)
-Discover and explore a collection of my AI prompts and creative ideas.
-
-### 💬 [Prompts.chat Profile](https://prompts.chat/@mirm14354)
-Browse more prompts and AI-focused contributions.
-
-### 🌍 [My Website](https://pooria.sitepardazan.com)
-Visit my personal website to learn more about my work and projects.
-
-## 🌐 Connect With Me
-
-- 📸 **Instagram:** [@pb_god_ai](https://instagram.com/pb_god_ai)
-- 💬 **Telegram:** [@xpoorib](https://t.me/xpoorib)
-- 📧 **Email:** [mirm143542@gmail.com](mailto:mirm143542@gmail.com)
-
-## ⚠️ Previous GitHub Account
-
-My former account, **pooria683**, was banned.
-
-## 📊 GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=xpoorib&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=xpoorib&layout=compact&theme=tokyonight" alt="Top Languages" />
-</p>
-
-## 🤝 Let's Connect
-
-I'm always interested in learning, collaboration, useful projects, and conversations about AI.
-
-**Feel free to reach out!**
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
